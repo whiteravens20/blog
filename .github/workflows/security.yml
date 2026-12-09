@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
 
       # One summary comment per PR (vulnerabilities, licenses, OpenSSF Scorecard), updated in place.
-      - uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5.0.0
+      - uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
         with:
           fail-on-severity: high
           comment-summary-in-pr: always
@@ -62,7 +62,7 @@ jobs:
           exit-code: '1'  # Fail the build on HIGH/CRITICAL vulnerabilities
 
       - name: Upload Trivy SARIF
-        uses: github/codeql-action/upload-sarif@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4.39.1
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         if: always()
         with:
           sarif_file: trivy-fs.sarif
