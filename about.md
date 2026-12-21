@@ -28,7 +28,7 @@ This blog is where we write about one self-hosted project a week, and about what
 
 ## Find us
 
-- Email &mdash; <a href="mailto:kontakt@whiteravens.net">kontakt@whiteravens.net</a>
+- Email &mdash; <a href="mailto:contact@whiteravens.net">contact@whiteravens.net</a>
 - GitHub &mdash; <a href="https://github.com/whiteravens20">@whiteravens20</a>
 - Mastodon &mdash; <a href="https://mastodon.social/@whiteravens" rel="me">@whiteravens@mastodon.social</a>
 - Support our work &mdash; <a href="https://ko-fi.com/whiteravens20" rel="noopener">ko-fi.com/whiteravens20</a>
